@@ -1,43 +1,99 @@
-# Prof-Joseph-Kayefor-Ebigwai
-Senior Data Analyst | Business Intelligence Analyst | ESG Analytics Specialist | Founder &amp; Managing Director, Mifor Consult|ESG Analytics | Sustainability | Climate Risk Specialist
+
+Prof. Joseph Kayefor Ebigwai
+Senior Data Analyst | Business Intelligence Analyst | ESG Analytics Specialist
+
+Founder & Managing Director, Mifor Consult
+
+ESG Analytics | Sustainability Reporting | Climate Risk Assessment | Data Science & Business Analytics
 
 About Me
 
-Results-driven Data Analytics and Business Intelligence Professional with expertise in Python, SQL, Machine Learning, Predictive Analytics, Business Intelligence Reporting, ESG Analytics, Sustainability Assessment, and Climate Risk Analysis.
+Results-driven Data Analytics and Business Intelligence Professional with expertise in Python, SQL, Machine Learning, Predictive Analytics, Data Visualization, Business Intelligence Reporting, ESG Analytics, Sustainability Assessment, and Climate Risk Analysis.
 
-I combine over 20+ years of consulting, research, project leadership, and sustainability expertise with modern data analytics techniques to solve complex business and environmental challenges.
+I combine over 20 years of consulting, research, project leadership, and sustainability expertise with modern data analytics techniques to solve complex business, environmental, and organizational challenges. My work focuses on transforming data into actionable insights that support strategic planning, operational improvement, risk management, sustainability performance, and evidence-based decision-making.
 
----
+Technical Skills
+Data Analytics & Machine Learning
+Python
+Pandas
+NumPy
+Scikit-learn
+Machine Learning
+Predictive Analytics
+Statistical Analysis
+Business Intelligence & Visualization
+Power BI
+Tableau
+Microsoft Excel
+Dashboard Development
+KPI Reporting
+Data Visualization
+Database Technologies
+SQL
+MySQL
+PostgreSQL
+Sustainability & ESG Analytics
+ESG Reporting
+Sustainability Assessment
+Climate Risk Analysis
+Environmental Data Analytics
+Impact Assessment
 
-### Technical Skills
+Education
+Post Graduate Program in Data Science & Business Analytics
 
-- Python
-- SQL
-- Power BI
-- Tableau
-- Pandas
-- NumPy
-- Scikit-learn
-- Machine Learning
-- Business Intelligence
-- Data Visualization
-- ESG Analytics
-- Sustainability Reporting
+The University of Texas at Austin, USA
 
----
+Master of Machine Learning, Artificial Intelligence & Data Science (In Progress)
 
-### Education
+Deakin University, Australia
 
-- Post Graduate Program in Data Science & Business Analytics – The University of Texas at Austin
-- Master of Machine Learning, Artificial Intelligence & Data Science (In Progress) – Deakin University
-- PhD Plant Science & Biotechnology – University of Port Harcourt
+Master of Science (MSc), Climate Change Science and Development
 
----
+University of Calabar, Nigeria
 
-### Connect With Me
+Doctor of Philosophy (PhD), Plant Science and Biotechnology
 
-LinkedIn:
-www.linkedin.com/in/josephebigwai-miforconsult
+University of Port Harcourt, Nigeria
 
-Email:
+Master of Science (MSc), Plant Science and Biotechnology
+
+University of Port Harcourt, Nigeria
+
+Bachelor of Science (BSc), Biological Sciences
+
+University of Calabar, Nigeria
+
+Publications & Research
+
+Published multiple peer-reviewed scientific papers in:
+
+Climate Change Adaptation
+Biodiversity Conservation
+Environmental Sustainability
+Ecological Assessment
+Pollution Monitoring
+Sustainability Analytics
+Environmental Management
+
+Research publications are indexed in recognised academic databases, including Google Scholar, Scopus, Web of Science, CABI, and other international research platforms.
+
+Google Scholar
+
+https://scholar.google.com/citations?hl=en&user=CgoZCOgAAAAJ
+
+Featured Analytics Projects
+EasyVisa Predictive Analytics
+Customer Segmentation Analysis
+Business Intelligence & SQL Analytics
+Predictive Forecasting Models
+ESG Analytics Dashboard
+Climate Risk Analytics Dashboard
+Connect With Me
+LinkedIn
+
+https://www.linkedin.com/in/josephebigwai-miforconsult
+
+Email
+
 ebijoe4@gmail.com
